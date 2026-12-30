@@ -1,0 +1,13 @@
+SOLVENG by Danijel Mijić. Record of 29 December 2026.
+
+Since September 2026 I have been developing three products for subsea pipeline engineers:
+SEAL (installation analysis), OCTOPUS (in-place analysis) and SOLVENG Academy (interactive course, 37 modules, 218 lessons).
+The programs use my own solvers. The complete files are kept in a private archive.
+
+SHA-256 of the list of all files (SHA256.txt):
+c0a08af794d6c72484f7b3af9fec92efc9d5f42463d3bb32b48309ba9665a810
+
+SHA-256 of the unaltered originals:
+1f00c056e7f6dc70a6e03f78d0da83a53a8d9b02b837dbbe20b99861db9270ca
+
+These fingerprints show later that the files existed on the day this note was published. They reveal nothing of the content.
